@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headphones</title>
+    <link rel="stylesheet" href="fortunate.css">
+    <link rel="icon" type="image/png" href="headphpnee.jpeg">
+</head>
+<style>
+    nav li{
+        position: relative;
+        text-decoration: none;
+    }
+    nav li::after{
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 0;
+        height: 3px;
+        background: blueviolet;
+        transition: width 0.5s ease;
+    }
+    nav li:hover::after{
+        width: 100%
+    }
+    .Forever h1{
+        animation: puls 3s infinite;
+    }
+    @keyframes puls {
+        0%, 100% { transform: scale(1.2); color: brown;}
+        50% { transform: scale(1.5); color: chartreuse;}
+    }
+    .fire span {
+        display: inline-block;
+        padding-left: 100%;
+        transition: all 0.3s ease;
+        animation: slide 7s linear infinite;
+    }
+    @keyframes slide {
+        from { transform: translateX(0);}
+        to { transform: translateX(-100%);}
+    }
+    .click{
+        background: cornflowerblue;
+        color: blueviolet;
+        font-size: 14px;
+        transition: all 0.6s ease-in;
+        animation: cub 3s infinite;
+    }
+    @keyframes cub {
+        0%, 20%, 50%, 80%, 100% { transform: translateY(0);}
+        40% { transform: translateY(-10px);}
+        60% { transform: translateY(-5px);}
+    }
+</style>
+<body>
+   <header>
+    <h1>My Varieties</h1>
+    <nav>
+        <li><a href="headphonees.jpeg">STORES</a></li>
+        <li><a href="kitten headphones.jpeg">GIRLS</a></li>
+        <li><a href="headphone project.jpeg">BOYS</a></li>
+        <li><a href="headphonesss.jpeg">UNISEX</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+    </nav>
+   </header>
+   <section class="headphones">
+    <h3>Welcome to headphones world</h3>
+    <p>Heaphones world offers a site in which you can order and receive your favourite headphones, We are glad to be at your services 24/7</p>
+    <a href="request.html">
+        <button class="click">GET YOUR HEADPHONES TODAY</button>
+    </a>
+   </section>
+   <section class="bunny">
+    <h1 class="fire"><span>LOVELY HEADPHONES</span></h1>
+    <div class="bunny-contianer">
+        <div class="Forever">
+            <img src="headphonesss.jpeg">
+            <h1>SONY</h1>
+            <p>The best of them all</p>
+        </div>
+        <div class="Forever">
+            <img src="heaphonepp.jpeg">
+            <h1>BT5.3</h1>
+            <p>Always Classic</p>
+        </div>
+        <div class="Forever">
+            <img src="headphones2.jpeg">
+            <h1>P47</h1>
+            <p>Forever the best</p>
+        </div>
+        <div class="Forever">
+            <img src="headphoness.jpeg">
+            <h1>JBL</h1>
+            <p>We're always at your services</p>
+        </div>
+    </div>
+   </section>
+   <!-- <section>
+    <form>
+        <label>Email:</label>
+        <input type="email" placeholder="enter your email" required>
+        <label>Contact:</label>
+        <input type="contact" placeholder="enter your phone number" required>
+    </form>
+   </section> -->
+   <footer>
+    <p>Thanks for patronizing</p>
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="enter your name"required><br></br>
+        <label>Contact:</label>
+        <input type="text" placeholder="input your phone number"required><br></br>
+    </form>
+    <button>SUBMIT</button>
+    <p>&copy;2025 @aanuoluwaloseyijesusbunny.com Heaphones Stores. All rights reserved</p>
+   </footer>
+</body>
+</html>
